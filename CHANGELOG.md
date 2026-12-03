@@ -1,5 +1,10 @@
 # bedrock-service-agent ChangeLog
 
+## 10.5.0 - 2026-12-dd
+
+### Changed
+- Use `@bedrock/service-core@12`.
+
 ## 10.4.0 - 2026-06-24
 
 ### Changed
